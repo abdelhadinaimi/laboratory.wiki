@@ -1,6 +1,6 @@
 # Welcome to Laboratory
 
-If you want to contribute to the project, you will need to push your changes to a new branch, to this you need to :
+If you want to contribute to the project, you will need to push your changes to a new branch, for this you need to :
 
 firstly go to the [issues](https://github.com/WhizzMirray/laboratory/issues) tab and find something to do, and remember the issue id.
 
