@@ -10,3 +10,5 @@ firstly go to the [issues](https://github.com/WhizzMirray/laboratory/issues) tab
 4. `git checkout -b <branch-name>` create a local branch
 5. `git add .` then `git commit -m "<your message>"` to stage a change. If you want to close an issue your message must contain `fixes #id`, with the id of the issue
 6. Push to the branch you just created with `git push origin <branch-name>` 
+
+After pushing go to Github and change into your branch and press the pull request button to send a pull request.
