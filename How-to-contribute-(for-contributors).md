@@ -8,5 +8,5 @@ firstly go to the [issues](https://github.com/WhizzMirray/laboratory/issues) tab
 2. Update your local files with `git pull origin master`
 3. Do your work or fix something
 4. `git checkout -b <branch-name>` create a local branch
-5. `git add .` then `git commit -m "<your message>"` to stage a change. If you want to close an issue you message must contain "fixes #n", n is the id of the issue
+5. `git add .` then `git commit -m "<your message>"` to stage a change. If you want to close an issue your message must contain `fixes #id`, with the id of the issue
 6. Push to the branch you just created with `git push origin <branch-name>` 
